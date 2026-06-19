@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sangfor Technologies - Leading global provider of Cloud Infrastructure, Cybersecurity, and AI-driven IT solutions. Secure, scale, and innovate with confidence.">
+    <title>Sangfor Technologies | Cloud · Security · AI-Driven IT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%231B6DFF'/></svg>">
+</head>
+<body>
+    <!-- Animated background grid -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+    <!-- Announcement bar -->
+    <div class="announcement" id="announcement">
+        <div class="container announcement__inner">
+            <span class="announcement__badge">NEW</span>
+            <p class="announcement__text">Sangfor Cyber Command 2.0 — AI-Native SOC is now generally available. <a href="#solutions" class="announcement__link">Explore the platform →</a></p>
+            <button class="announcement__close" id="closeAnnouncement" aria-label="Dismiss announcement">&times;</button>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="logo" aria-label="Sangfor Technologies home">
+                <svg class="logo__mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M20 2L36 11V29L20 38L4 29V11L20 2Z" stroke="url(#lg)" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M13 20.5L18 25.5L27 14.5" stroke="url(#lg)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="lg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#1B6DFF"/>
+                            <stop offset="1" stop-color="#00D4FF"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo__text">Sangfor</span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Primary">
+                <ul class="nav__list">
+                    <li class="nav__item nav__item--has-mega">
+                        <a href="#solutions" class="nav__link">Solutions <svg class="nav__chevron" width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></a>
+                        <div class="mega">
+                            <div class="mega__grid">
+                                <a href="#cloud" class="mega__card">
+                                    <span class="mega__icon mega__icon--cloud">☁️</span>
+                                    <div>
+                                        <h4>Cloud Infrastructure</h4>
+                                        <p>Hyperconverged & private cloud platforms</p>
+                                    </div>
+                                </a>
+                                <a href="#security" class="mega__card">
+                                    <span class="mega__icon mega__icon--sec">🛡️</span>
+                                    <div>
+                                        <h4>Cybersecurity</h4>
+                                        <p>Zero Trust, NGFW & threat intelligence</p>
+                                    </div>
+                                </a>
+                                <a href="#ai" class="mega__card">
+                                    <span class="mega__icon mega__icon--ai">🧠</span>
+                                    <div>
+                                        <h4>AI-Driven IT</h4>
+                                        <p>AIOps & intelligent automation</p>
+                                    </div>
+                                </a>
+                                <a href="#solutions" class="mega__card">
+                                    <span class="mega__icon mega__icon--infra">🌐</span>
+                                    <div>
+                                        <h4>Cloud & Edge</h4>
+                                        <p>Multi-cloud, edge & managed services</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav__item"><a href="#platform" class="nav__link">Platform</a></li>
+                    <li class="nav__item"><a href="#customers" class="nav__link">Customers</a></li>
+                    <li class="nav__item"><a href="#insights" class="nav__link">Insights</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Company</a></li>
+                </ul>
+                <div class="nav__cta-mobile">
+                    <a href="#contact" class="btn btn--ghost btn--block">Contact Sales</a>
+                    <a href="#contact" class="btn btn--primary btn--block">Get Started</a>
+                </div>
+            </nav>
+
+            <div class="header__actions">
+                <a href="#contact" class="header__signin">Sign in</a>
+                <a href="#contact" class="btn btn--primary btn--sm">Get Started</a>
+                <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="container hero__inner">
+                <div class="hero__content" data-reveal>
+                    <span class="pill">
+                        <span class="pill__dot"></span>
+                        Trusted by 26,000+ enterprises worldwide
+                    </span>
+                    <h1 class="hero__title">
+                        Secure the cloud.<br>
+                        <span class="grad-text">Empower with AI.</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Sangfor unifies <strong>cloud infrastructure</strong>, <strong>cybersecurity</strong>,
+                        and <strong>AI-driven intelligence</strong> into a single, seamlessly orchestrated platform —
+                        so your business can scale fearlessly and innovate faster.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary btn--lg">
+                            Start your journey
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.75 9H14.25M14.25 9L9.75 4.5M14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a href="#platform" class="btn btn--ghost btn--lg">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.25" stroke="currentColor" stroke-width="1.6"/><path d="M7 6.5L12 9L7 11.5V6.5Z" fill="currentColor"/></svg>
+                            Watch overview
+                        </a>
+                    </div>
+
+                    <div class="hero__trust">
+                        <p class="hero__trust-label">Powering digital transformation for</p>
+                        <div class="hero__logos">
+                            <span>TELEKOM</span><span>NEXTRA</span><span>FINCORP</span><span>OMNIBANK</span><span>GOVCLOUD</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__visual" data-reveal data-reveal-delay="200">
+                    <div class="orbit">
+                        <div class="orbit__ring orbit__ring--1"></div>
+                        <div class="orbit__ring orbit__ring--2"></div>
+                        <div class="orbit__ring orbit__ring--3"></div>
+                        <div class="orbit__core">
+                            <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                                <path d="M28 6L48 17.5V38.5L28 50L8 38.5V17.5L28 6Z" stroke="url(#hc)" stroke-width="2.5" stroke-linejoin="round"/>
+                                <path d="M19 28L25 34L37 20" stroke="url(#hc)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <defs><linearGradient id="hc" x1="8" y1="6" x2="48" y2="50"><stop stop-color="#1B6DFF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs>
+                            </svg>
+                        </div>
+                        <div class="orbit__node orbit__node--cloud"><span>☁️</span><em>Cloud</em></div>
+                        <div class="orbit__node orbit__node--sec"><span>🛡️</span><em>Security</em></div>
+                        <div class="orbit__node orbit__node--ai"><span>🧠</span><em>AI</em></div>
+                    </div>
+                    <div class="hero__cards">
+                        <div class="float-card float-card--a">
+                            <div class="float-card__icon">⚡</div>
+                            <div><strong>99.99%</strong><small>Uptime SLA</small></div>
+                        </div>
+                        <div class="float-card float-card--b">
+                            <div class="float-card__icon">🔒</div>
+                            <div><strong>Zero Trust</strong><small>By design</small></div>
+                        </div>
+                        <div class="float-card float-card--c">
+                            <div class="float-card__icon">📈</div>
+                            <div><strong>3.2M+</strong><small>Threats blocked / day</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__scroll">
+                <span>Scroll</span>
+                <div class="hero__scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- Logo strip / trust bar -->
+        <section class="trustbar">
+            <div class="container">
+                <p class="trustbar__label">Recognized by industry analysts & powering mission-critical workloads globally</p>
+                <div class="trustbar__strip">
+                    <div class="trustbar__item">Gartner® Magic Quadrant</div>
+                    <div class="trustbar__divider"></div>
+                    <div class="trustbar__item">Forrester Wave™</div>
+                    <div class="trustbar__divider"></div>
+                    <div class="trustbar__item">ISO 27001</div>
+                    <div class="trustbar__divider"></div>
+                    <div class="trustbar__item">CSA STAR</div>
+                    <div class="trustbar__divider"></div>
+                    <div class="trustbar__item">SOC 2 Type II</div>
+                    <div class="trustbar__divider"></div>
+                    <div class="trustbar__item">GDPR Ready</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="stats">
+            <div class="container stats__grid">
+                <div class="stat" data-reveal>
+                    <div class="stat__num"><span data-count="26">0</span>K+</div>
+                    <p class="stat__label">Enterprise customers</p>
+                </div>
+                <div class="stat" data-reveal data-reveal-delay="100">
+                    <div class="stat__num"><span data-count="90">0</span>+</div>
+                    <p class="stat__label">Countries served</p>
+                </div>
+                <div class="stat" data-reveal data-reveal-delay="200">
+                    <div class="stat__num"><span data-count="9000">0</span>+</div>
+                    <p class="stat__label">R&D engineers</p>
+                </div>
+                <div class="stat" data-reveal data-reveal-delay="300">
+                    <div class="stat__num"><span data-count="20">0</span>%</div>
+                    <p class="stat__label">Of revenue reinvested in R&D</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solutions -->
+        <section class="section solutions" id="solutions">
+            <div class="container">
+                <div class="section__head" data-reveal>
+                    <span class="section__eyebrow">One platform, three pillars</span>
+                    <h2 class="section__title">Everything you need to build, secure & automate</h2>
+                    <p class="section__lead">A unified architecture that converges cloud, security, and AI — eliminating silos and accelerating outcomes across your entire IT estate.</p>
+                </div>
+
+                <div class="solutions__grid">
+                    <!-- Cloud -->
+                    <article class="sol sol--cloud" id="cloud" data-reveal>
+                        <div class="sol__glow"></div>
+                        <div class="sol__head">
+                            <div class="sol__icon">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M8 19.5C5.2 19.5 3 17.3 3 14.5C3 11.9 4.9 9.8 7.4 9.5C8.1 6.4 10.9 4 14.2 4C18.1 4 21.2 7.1 21.2 11C21.2 11.1 21.2 11.1 21.2 11.2C23.6 11.6 25.4 13.7 25.4 16.2C25.4 19 23.1 21.3 20.3 21.3" stroke="url(#cl)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 19.5H20.3" stroke="url(#cl)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="cl" x1="3" y1="4" x2="25" y2="21"><stop stop-color="#1B6DFF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs></svg>
+                            </div>
+                            <span class="sol__tag">CLOUD INFRASTRUCTURE</span>
+                        </div>
+                        <h3 class="sol__title">Hyperconverged & Private Cloud</h3>
+                        <p class="sol__desc">Run any workload anywhere with a software-defined infrastructure that pools compute, storage, and network into one resilient, elastic fabric.</p>
+                        <ul class="sol__list">
+                            <li>Scale-out HCI with linear performance</li>
+                            <li>Self-service private cloud & DRaaS</li>
+                            <li>Seamless multi-cloud & edge orchestration</li>
+                            <li>2x storage efficiency vs. legacy SAN</li>
+                        </ul>
+                        <div class="sol__metric">
+                            <div><strong>10M+</strong><span>IOPS per node</span></div>
+                            <div><strong><1ms</strong><span>Latency</span></div>
+                        </div>
+                        <a href="#contact" class="sol__link">Explore Cloud →</a>
+                    </article>
+
+                    <!-- Security -->
+                    <article class="sol sol--sec" id="security" data-reveal data-reveal-delay="120">
+                        <div class="sol__glow"></div>
+                        <div class="sol__head">
+                            <div class="sol__icon">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 2.5L23.5 6V13.5C23.5 19.5 19.4 24.5 14 25.5C8.6 24.5 4.5 19.5 4.5 13.5V6L14 2.5Z" stroke="url(#se)" stroke-width="2" stroke-linejoin="round"/><path d="M10 14L13 17L18 11.5" stroke="url(#se)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="se" x1="4.5" y1="2.5" x2="23.5" y2="25.5"><stop stop-color="#FF6B35"/><stop offset="1" stop-color="#FFB347"/></linearGradient></defs></svg>
+                            </div>
+                            <span class="sol__tag">CYBERSECURITY</span>
+                        </div>
+                        <h3 class="sol__title">Zero Trust Security Fabric</h3>
+                        <p class="sol__desc">Detect, investigate, and neutralize threats in real time with a converged security platform powered by global threat intelligence.</p>
+                        <ul class="sol__list">
+                            <li>Next-Gen Firewall & IAM</li>
+                            <li>AI-powered XDR & SOC automation</li>
+                            <li>Zero Trust Network Access (ZTNA)</li>
+                            <li>Continuous attack-surface management</li>
+                        </ul>
+                        <div class="sol__metric">
+                            <div><strong>3.2B+</strong><span>Threats stopped</span></div>
+                            <div><strong>100%</strong><span>SOC automation</span></div>
+                        </div>
+                        <a href="#contact" class="sol__link">Explore Security →</a>
+                    </article>
+
+                    <!-- AI -->
+                    <article class="sol sol--ai" id="ai" data-reveal data-reveal-delay="240">
+                        <div class="sol__glow"></div>
+                        <div class="sol__head">
+                            <div class="sol__icon">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="6" cy="7" r="2.5" stroke="url(#ai)" stroke-width="2"/><circle cx="6" cy="21" r="2.5" stroke="url(#ai)" stroke-width="2"/><circle cx="22" cy="7" r="2.5" stroke="url(#ai)" stroke-width="2"/><circle cx="22" cy="21" r="2.5" stroke="url(#ai)" stroke-width="2"/><circle cx="14" cy="14" r="3.5" stroke="url(#ai)" stroke-width="2"/><path d="M8.5 8.5L11.5 12M19.5 8.5L16.5 12M8.5 19.5L11.5 16M19.5 19.5L16.5 16" stroke="url(#ai)" stroke-width="1.8"/><defs><linearGradient id="ai" x1="3.5" y1="4.5" x2="24.5" y2="23.5"><stop stop-color="#7B5CFF"/><stop offset="1" stop-color="#C44CFF"/></linearGradient></defs></svg>
+                            </div>
+                            <span class="sol__tag">AI-DRIVEN IT</span>
+                        </div>
+                        <h3 class="sol__title">AIOps & Intelligent Automation</h3>
+                        <p class="sol__desc">Let AI handle the toil. Sangfor Intelligence predicts, diagnoses, and optimizes your infrastructure and security posture autonomously.</p>
+                        <ul class="sol__list">
+                            <li>Predictive failure & self-healing</li>
+                            <li>Natural-language operations console</li>
+                            <li>Autonomous threat hunting & response</li>
+                            <li>70% faster root-cause analysis</li>
+                        </ul>
+                        <div class="sol__metric">
+                            <div><strong>70%</strong><span>Less manual ops</span></div>
+                            <div><strong>24/7</strong><span>Autonomous SOC</span></div>
+                        </div>
+                        <a href="#contact" class="sol__link">Explore AI →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Platform / Unified architecture -->
+        <section class="section platform" id="platform">
+            <div class="container platform__inner">
+                <div class="platform__copy" data-reveal>
+                    <span class="section__eyebrow">The Sangfor Matrix Platform</span>
+                    <h2 class="section__title">One control plane for your entire IT universe</h2>
+                    <p class="section__lead">Stop juggling disconnected tools. Sangfor Matrix unifies cloud, security, and AI under a single pane of glass — with shared intelligence that gets smarter with every interaction.</p>
+
+                    <div class="platform__features">
+                        <div class="pfeature">
+                            <div class="pfeature__icon">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="3" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 8H19M8 3V19" stroke="currentColor" stroke-width="1.8"/></svg>
+                            </div>
+                            <div>
+                                <h4>Unified Observability</h4>
+                                <p>Full-stack visibility from edge to app, with AI-correlated insights.</p>
+                            </div>
+                        </div>
+                        <div class="pfeature">
+                            <div class="pfeature__icon">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2L3 6V11C3 15.5 6.3 19.7 11 20.5C15.7 19.7 19 15.5 19 11V6L11 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                            </div>
+                            <div>
+                                <h4>Shared Intelligence Core</h4>
+                                <p>One AI brain fuels cloud optimization and threat defense alike.</p>
+                            </div>
+                        </div>
+                        <div class="pfeature">
+                            <div class="pfeature__icon">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 16L8 12L11 15L17 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 8H17V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </div>
+                            <div>
+                                <h4>Open & API-First</h4>
+                                <p>1500+ integrations and a full REST/Event API out of the box.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn--primary">Tour the platform</a>
+                </div>
+
+                <div class="platform__visual" data-reveal data-reveal-delay="150">
+                    <div class="console">
+                        <div class="console__bar">
+                            <span class="console__dot console__dot--r"></span>
+                            <span class="console__dot console__dot--y"></span>
+                            <span class="console__dot console__dot--g"></span>
+                            <span class="console__title">Sangfor Matrix · Live Console</span>
+                        </div>
+                        <div class="console__body">
+                            <div class="console__row">
+                                <div class="kpi kpi--cloud">
+                                    <span class="kpi__label">Cloud Health</span>
+                                    <span class="kpi__value">Optimal</span>
+                                    <div class="kpi__bar"><i style="width:94%"></i></div>
+                                </div>
+                                <div class="kpi kpi--sec">
+                                    <span class="kpi__label">Threat Score</span>
+                                    <span class="kpi__value">Low · 12</span>
+                                    <div class="kpi__bar"><i style="width:18%"></i></div>
+                                </div>
+                            </div>
+                            <div class="console__chart">
+                                <div class="chart">
+                                    <svg viewBox="0 0 320 110" preserveAspectRatio="none">
+                                        <defs>
+                                            <linearGradient id="cag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B6DFF" stop-opacity="0.5"/><stop offset="1" stop-color="#1B6DFF" stop-opacity="0"/></linearGradient>
+                                        </defs>
+                                        <path class="chart__area" d="M0,80 L20,70 L40,75 L60,55 L80,60 L100,40 L120,48 L140,30 L160,38 L180,22 L200,30 L220,18 L240,26 L260,14 L280,20 L300,8 L320,14 L320,110 L0,110 Z" fill="url(#cag)"/>
+                                        <path class="chart__line" d="M0,80 L20,70 L40,75 L60,55 L80,60 L100,40 L120,48 L140,30 L160,38 L180,22 L200,30 L220,18 L240,26 L260,14 L280,20 L300,8 L320,14" fill="none" stroke="#1B6DFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="console__feed">
+                                <div class="feed__item"><span class="feed__dot feed__dot--ok"></span>AI auto-scaled cluster <strong>prod-eu-1</strong> +4 nodes</div>
+                                <div class="feed__item"><span class="feed__dot feed__dot--ok"></span>Threat <strong>0x9F2A</strong> quarantined automatically</div>
+                                <div class="feed__item"><span class="feed__dot feed__dot--info"></span>Cost optimized: <strong>$48K/yr</strong> projected savings</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capabilities / Feature highlights -->
+        <section class="section capabilities" id="features">
+            <div class="container">
+                <div class="section__head" data-reveal>
+                    <span class="section__eyebrow">Why teams choose Sangfor</span>
+                    <h2 class="section__title">Engineered for resilience, built for scale</h2>
+                </div>
+                <div class="cap__grid">
+                    <div class="cap" data-reveal>
+                        <div class="cap__icon cap__icon--blue">⚡</div>
+                        <h3>Lightning Performance</h3>
+                        <p>Hardware-accelerated networking and storage deliver sub-millisecond response for the most demanding workloads.</p>
+                    </div>
+                    <div class="cap" data-reveal data-reveal-delay="80">
+                        <div class="cap__icon cap__icon--orange">🛰️</div>
+                        <h3>Global Edge Network</h3>
+                        <p>50+ points of presence bring compute and security closer to your users, everywhere.</p>
+                    </div>
+                    <div class="cap" data-reveal data-reveal-delay="160">
+                        <div class="cap__icon cap__icon--purple">🔐</div>
+                        <h3>Defense in Depth</h3>
+                        <p>Layered controls — from the silicon to the cloud — keep your data sovereign and secure.</p>
+                    </div>
+                    <div class="cap" data-reveal data-reveal-delay="0">
+                        <div class="cap__icon cap__icon--cyan">🤖</div>
+                        <h3>Autonomous Operations</h3>
+                        <p>AI agents handle provisioning, patching, and incident response while you sleep.</p>
+                    </div>
+                    <div class="cap" data-reveal data-reveal-delay="80">
+                        <div class="cap__icon cap__icon--green">🌱</div>
+                        <h3>Sustainable by Design</h3>
+                        <p>Up to 40% lower energy footprint through intelligent resource consolidation.</p>
+                    </div>
+                    <div class="cap" data-reveal data-reveal-delay="160">
+                        <div class="cap__icon cap__icon--pink">🧩</div>
+                        <h3>Composable & Open</h3>
+                        <p>Plug into the tools you already love with native APIs and open standards.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customers / Testimonials -->
+        <section class="section customers" id="customers">
+            <div class="container">
+                <div class="section__head" data-reveal>
+                    <span class="section__eyebrow">Customer stories</span>
+                    <h2 class="section__title">Trusted with mission-critical workloads</h2>
+                </div>
+
+                <div class="customers__grid">
+                    <article class="case" data-reveal>
+                        <div class="case__logo">NEXTRA BANK</div>
+                        <p class="case__quote">"Sangfor's converged platform let us consolidate 14 data centers into 3, cut incident response by 80%, and pass every compliance audit on the first try."</p>
+                        <div class="case__author">
+                            <div class="case__avatar" style="background:linear-gradient(135deg,#1B6DFF,#00D4FF)">DA</div>
+                            <div>
+                                <strong>Daniel Achebe</strong>
+                                <span>Group CIO, Nextra Bank</span>
+                            </div>
+                        </div>
+                        <div class="case__stats">
+                            <div><strong>80%</strong><span>Faster response</span></div>
+                            <div><strong>$6M</strong><span>Annual savings</span></div>
+                        </div>
+                    </article>
+                    <article class="case case--accent" data-reveal data-reveal-delay="120">
+                        <div class="case__logo">GOVCLOUD AGENCY</div>
+                        <p class="case__quote">"Their Zero Trust fabric and AI-driven SOC gave our public-sector teams confidence to move sensitive workloads to a sovereign cloud."</p>
+                        <div class="case__author">
+                            <div class="case__avatar" style="background:linear-gradient(135deg,#FF6B35,#FFB347)">MR</div>
+                            <div>
+                                <strong>Maria Rossi</strong>
+                                <span>CTO, GovCloud Agency</span>
+                            </div>
+                        </div>
+                        <div class="case__stats">
+                            <div><strong>0</strong><span>Breaches in 3 yrs</span></div>
+                            <div><strong>99.99%</strong><span>Availability</span></div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="industries" data-reveal>
+                    <span class="industries__label">Serving leaders across</span>
+                    <div class="industries__chips">
+                        <span class="chip">Finance & Banking</span>
+                        <span class="chip">Government</span>
+                        <span class="chip">Healthcare</span>
+                        <span class="chip">Education</span>
+                        <span class="chip">Manufacturing</span>
+                        <span class="chip">Telecom</span>
+                        <span class="chip">Retail</span>
+                        <span class="chip">Energy</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Insights -->
+        <section class="section insights" id="insights">
+            <div class="container">
+                <div class="section__head" data-reveal>
+                    <span class="section__eyebrow">Insights & resources</span>
+                    <h2 class="section__title">Stay ahead of what's next</h2>
+                </div>
+                <div class="insights__grid">
+                    <article class="post" data-reveal>
+                        <div class="post__media post__media--1"><span class="post__cat">REPORT</span></div>
+                        <div class="post__body">
+                            <span class="post__date">Research · 8 min read</span>
+                            <h3>The 2025 State of AI-Native Security Operations</h3>
+                            <p>How autonomous SOCs are reshaping the threat landscape — and what it means for your team.</p>
+                            <a href="#contact" class="post__link">Read report →</a>
+                        </div>
+                    </article>
+                    <article class="post" data-reveal data-reveal-delay="100">
+                        <div class="post__media post__media--2"><span class="post__cat">GUIDE</span></div>
+                        <div class="post__body">
+                            <span class="post__date">Cloud · 12 min read</span>
+                            <h3>Architecting Zero Trust from Edge to Private Cloud</h3>
+                            <p>A practical blueprint for collapsing your security stack without compromise.</p>
+                            <a href="#contact" class="post__link">Read guide →</a>
+                        </div>
+                    </article>
+                    <article class="post" data-reveal data-reveal-delay="200">
+                        <div class="post__media post__media--3"><span class="post__cat">CASE STUDY</span></div>
+                        <div class="post__body">
+                            <span class="post__date">Customer · 6 min read</span>
+                            <h3>How Nextra Bank Modernized 14 Data Centers with Sangfor HCI</h3>
+                            <p>A global bank's journey to a sovereign, AI-optimized cloud in under 18 months.</p>
+                            <a href="#contact" class="post__link">Read story →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta" id="contact">
+            <div class="container">
+                <div class="cta__panel" data-reveal>
+                    <div class="cta__glow cta__glow--1"></div>
+                    <div class="cta__glow cta__glow--2"></div>
+                    <div class="cta__content">
+                        <h2 class="cta__title">Ready to build a smarter, safer cloud?</h2>
+                        <p class="cta__lead">Talk to a Sangfor specialist and get a tailored architecture assessment — free for qualifying enterprises.</p>
+                        <form class="cta__form" id="ctaForm" novalidate>
+                            <div class="field">
+                                <input type="email" id="ctaEmail" placeholder=" " required autocomplete="email">
+                                <label for="ctaEmail">Work email</label>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--lg">
+                                Book a demo
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.75 9H14.25M14.25 9L9.75 4.5M14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                        </form>
+                        <p class="cta__note" id="ctaNote">No spam. Privacy guaranteed. Our team replies within one business day.</p>
+                        <div class="cta__points">
+                            <span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8L7 12L13 4" stroke="#34F5C5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Free architecture assessment</span>
+                            <span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8L7 12L13 4" stroke="#34F5C5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> 30-day proof of concept</span>
+                            <span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8L7 12L13 4" stroke="#34F5C5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Dedicated solutions engineer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#" class="logo logo--light">
+                        <svg class="logo__mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M20 2L36 11V29L20 38L4 29V11L20 2Z" stroke="url(#lg2)" stroke-width="2.2" stroke-linejoin="round"/>
+                            <path d="M13 20.5L18 25.5L27 14.5" stroke="url(#lg2)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs><linearGradient id="lg2" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#1B6DFF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs>
+                        </svg>
+                        <span class="logo__text">Sangfor</span>
+                    </a>
+                    <p class="footer__tagline">Cloud. Security. AI. Unified.</p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M4.5 3a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM3 8h3v9H3V8zm5 0h2.9v1.3h.04c.4-.76 1.38-1.55 2.84-1.55 3.04 0 3.6 2 3.6 4.6V17h-3v-4.1c0-.98-.02-2.24-1.37-2.24-1.37 0-1.58 1.07-1.58 2.17V17H8V8z"/></svg></a>
+                        <a href="#" aria-label="X"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M13.5 2h2.3l-5 5.7L16.5 16h-4.6l-3.6-4.7L4.1 16H1.8l5.3-6.1L1.5 2H6.2l3.3 4.3L13.5 2zm-.8 12.5h1.3L6.3 3.3H5l7.7 11.2z"/></svg></a>
+                        <a href="#" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor"><path d="M21 6.5c-.2-1.3-.9-2.2-2.3-2.4C16.4 3.7 11 3.7 11 3.7s-5.4 0-7.7.4C1.9 4.3 1.2 5.2 1 6.5.6 8.9.6 11 .6 11s0 2.1.4 4.5c.2 1.3.9 2.2 2.3 2.4 2.3.4 7.7.4 7.7.4s5.4 0 7.7-.4c1.4-.2 2.1-1.1 2.3-2.4.4-2.4.4-4.5.4-4.5s0-2.1-.4-4.5zM8.8 14V8l5 3-5 3z"/></svg></a>
+                    </div>
+                </div>
+
+                <div class="footer__cols">
+                    <div class="footer__col">
+                        <h4>Solutions</h4>
+                        <ul>
+                            <li><a href="#cloud">Cloud Infrastructure</a></li>
+                            <li><a href="#security">Cybersecurity</a></li>
+                            <li><a href="#ai">AI-Driven IT</a></li>
+                            <li><a href="#platform">Unified Platform</a></li>
+                            <li><a href="#features">Managed Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#contact">About Sangfor</a></li>
+                            <li><a href="#insights">Newsroom</a></li>
+                            <li><a href="#contact">Careers</a></li>
+                            <li><a href="#contact">Investors</a></li>
+                            <li><a href="#contact">Partners</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#insights">Insights</a></li>
+                            <li><a href="#contact">Documentation</a></li>
+                            <li><a href="#customers">Case Studies</a></li>
+                            <li><a href="#contact">Training</a></li>
+                            <li><a href="#contact">Support</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><a href="#contact">Talk to Sales</a></li>
+                            <li><a href="#contact">Find a Partner</a></li>
+                            <li><a href="#contact">Request a Demo</a></li>
+                            <li><a href="#contact">Locations</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>© <span id="year"></span> Sangfor Technologies Inc. All rights reserved. A conceptual design.</p>
+                <div class="footer__legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Responsible Disclosure</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 16V4M10 4L4.5 9.5M10 4L15.5 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
